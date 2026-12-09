@@ -1,2 +1,2 @@
-19
-fingerprint-app-v19.zip
+20
+fingerprint-app-v20.zip
